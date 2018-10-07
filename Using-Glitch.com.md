@@ -1,4 +1,4 @@
-### How to host the bot using Glitch.com
+# How to host the bot using Glitch.com
 
 * First of all make an account on [Glitch](glitch.com), using GitHub.
 * Then click on **New Project** and then on **hello-express** (simple node app).
@@ -64,6 +64,13 @@ setInterval(() => {
 }
 ```
 This does so the bot will only be updated once per 10 minutes, due to that if your Discord Bot gets pinged 1000+ times per hour then it will change it's token.
+
+* Now, make a new file called **bot.js** and add everything from the **bot.js** file in this repository.
+
+### That should be it, now you just need to configure your **Discord bot token**, **Minecraft server IP**, **Minecraft server port** (and messages if you feel to do that).
+
+## If you want to be extra safe then follow these last steps.
+
 * Now go into your **.env** file. That looks like this ![.env file](https://i.imgur.com/fwED4kn.png?1) and remove everything inside of it.
 * Then add this into that file indsted.
 ```
@@ -71,6 +78,19 @@ BOT_TOKEN=abc123 //change to your Discord bot token
 SERVER_IP=mcserver.net //change to your Minecraft server IP
 SERVER_PORT=25565 //change to your Minecraft server port
 ```
-* Now, make a new file called bot.js and add everything from the bot.js file in this repository.
+* After you have done that then you will need to go into your **bot.js** file and change some stuff.
+* The rows **3**, **7** & **8** should be changed to this:
 
-That should be it, now you just need to configure your *Discord bot token*, *Minecraft server IP*, *Minecraft server port* and messages if you feel to do that.
+### ROW 3
+```
+client.login(process.env.BOT_TOKEN);
+```
+### ROW 7
+```
+var mcIP = (process.env.SERVER_IP);
+```
+### ROW 8
+```
+var mcPort = (process.env.SERVER_PORT);
+```
+This does so it's only you that can see the Bot Token, Server IP and Server Port.
