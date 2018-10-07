@@ -65,10 +65,12 @@ setInterval(() => {
 ```
 This does so the bot will only be updated once per 10 minutes, due to that if your Discord Bot gets pinged 1000+ times per hour then it will change it's token.
 * Now go into your **.env** file. That looks like this ![.env file](https://i.imgur.com/fwED4kn.png?1) and remove everything inside of it.
-* Then add this into that file:
+* Then add this into that file indsted.
 ```
 BOT_TOKEN=abc123 //change to your Discord bot token
 SERVER_IP=mcserver.net //change to your Minecraft server IP
 SERVER_PORT=25565 //change to your Minecraft server port
 ```
 * Now, make a new file called bot.js and add everything from the bot.js file in this repository.
+
+That should be it, now you just need to configure your *Discord bot token*, *Minecraft server IP*, *Minecraft server port* and messages if you feel to do that.
