@@ -72,7 +72,7 @@ This does so the bot will only be updated once per 10 minutes, due to that if yo
 ## If you want to be extra safe then follow these last steps.
 
 * To make it even more safe, go up to the left of your screen and click at the **Project Options**.
-* In there you should see a lock that looks something like this ![lock](https://i.imgur.com/MtiEHlC.png). Click on that so it changes color like this ![locked](https://i.imgur.com/HamDEEC.png).
+* In there you should see a lock that looks something like this ![lock](https://i.imgur.com/MtiEHlC.png). Click on that so it locks, like this ![locked](https://i.imgur.com/HamDEEC.png).
 
 Done, now only you will be able to view the project, except if you invite anyone else to help you.
 
