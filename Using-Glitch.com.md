@@ -2,6 +2,7 @@
 
 * First of all make an account on [Glitch](glitch.com), using GitHub.
 * Then click on **New Project** and then on **hello-express** (simple node app).
+* Go up to the right of your screen and click on the profile icon. Disable the option **Refresh App on Changes**.
 * Remove the files: **public/client.js**, **public/style.css**, **views/index.html** (and README.md).
 * Now remove everything inside of both **package.json** and **server.js**.
 * And put this code into **package.json**.
@@ -66,7 +67,8 @@ This does so the bot will only be updated once per 10 minutes, due to that if yo
 * Now go into your **.env** file. That looks like this ![.env file](https://i.imgur.com/fwED4kn.png?1) and remove everything inside of it.
 * Then add this into that file:
 ```
-BOT_TOKEN=abc123 //Discord bot token
-SERVER_IP=mcserver.net //Minecraft server IP
-SERVER_PORT=25565 //Minecraft server port
+BOT_TOKEN=abc123 //change to your Discord bot token
+SERVER_IP=mcserver.net //change to your Minecraft server IP
+SERVER_PORT=25565 //change to your Minecraft server port
 ```
+* Now, make a new file called bot.js and add everything from the bot.js file in this repository.
