@@ -3,7 +3,7 @@
 
 ![Reset your Bot Token](https://i.imgur.com/65pcSHC.png)
 
-* Invite your bot using this link:https://discordapp.com/oauth2/authorize?client_id=BOT-ID&scope=bot&permissions=76800 
+* Invite your bot using this link: https://discordapp.com/oauth2/authorize?client_id=BOT-ID&scope=bot&permissions=76800 
   * Don't forget to change the id to your BOT-ID!
   * **&permissions=76800** is not needed, it grants the bot permissions for: **sending messages**, **reading messages**, **viewing channels** and **manage messages**
   * If you want your bot to have all permissions (administrator permission) then change the number after the "=" to **8**
