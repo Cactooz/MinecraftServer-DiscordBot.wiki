@@ -20,7 +20,7 @@ Good Luck coding :D
   * Don't forget to change the id to your BOT-ID!
   * **&permissions=76800** is not needed, it grants the bot permissions for: **sending messages**, **reading messages**, **viewing channels** and **manage messages**
   * If you want your bot to have all permissions (administrator permission) then change the number after the "=" to **8**
-
+  * You can use this [Link](https://discordapi.com/permissions.html) to calculate the permission you want for your bot.
 ***
 
 * Potential ways of Hosting:
