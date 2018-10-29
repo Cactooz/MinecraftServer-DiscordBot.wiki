@@ -31,6 +31,6 @@ Good Luck coding :D
 ***
 
 * Minecraft Server status link:
- * All the data used in this bot is taken from this link: http://mcapi.us/server/status?ip=YOURIP&port=YOURPORT
- * Replace YOURIP and YOURPORT with the right IP and Port for your server. Example: http://mcapi.us/server/status?ip=mc.hypixel.net&port=25565
-   * You can check it out to see what data Minecraft are storing about your server.
+   * All the data used in this bot is taken from this link: http://mcapi.us/server/status?ip=YOURIP&port=YOURPORT
+   * Replace YOURIP and YOURPORT with the right IP and Port for your server. Example: http://mcapi.us/server/status?ip=mc.hypixel.net&port=25565
+     * You can check it out to see what data Minecraft are storing about your server.
