@@ -8,6 +8,8 @@ I'm glad that you want to use my Discord bot :D
 * [Using **Heroku.com**](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Using-Heroku.com)
 * [Tips and Tricks](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Tips-and-Tricks)
 
+Also I just want to say that this is my first big project that I'm coding and I'm doing this to learn. There may be errors in the code and it are probably a lot of ways to make the code better. I'm still quite new and I need to look at a lot of tutorials. If you found any errors then please tell me with a [Issue](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/issues/new/choose), thank you :D
+
 ### Disclaimers:
 * I do NOT take any responsibility...
   * if you spend money on stuff you don't need or want.
