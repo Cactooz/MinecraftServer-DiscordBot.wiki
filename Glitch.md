@@ -44,7 +44,7 @@ setInterval(() => {
 "throttle": 600000
 }
 ```
-This does so the bot will only be updated once per 10 minutes, due to that if your Discord Bot gets pinged 1000+ times per hour then it will change it's token.
+*This does so the bot will only be updated once per 10 minutes, due to that if your Discord Bot gets pinged 1000+ times per hour then it will change it's token.*
 
 * Now, make a new file called **bot.js** and add everything from the **[bot.js](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/blob/master/bot.js)** file in this repository.
 
