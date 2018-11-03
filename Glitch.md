@@ -5,27 +5,8 @@
 * Go up to the right of your screen and click on the profile icon. Disable the option **Refresh App on Changes**.
 * Remove the files: **public/client.js**, **public/style.css**, **views/index.html** (and README.md).
 * Now remove everything inside of both **package.json** and **server.js**.
-* And put this code into **package.json**.
-```
-{
-  "name": "Server-Status",
-  "description": "Minecraft-Server-Status",
-  "version": "0.0.0",
-  "main": "bot.js",
-  "scripts": {
-    "start": "node bot.js"
-  },
-  "engines": {
-    "node": "8.4.0"
-  },
-  "dependencies": {
-    "request": "^2.88.0",
-    "discord": "^0.8.2",
-    "discord.js": "^11.4.2"
-  }
-}
-```
-* And put this code into **server.js**.
+* And add the code code from my **[package.json](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/blob/master/package.json)** into the **package.json** on Glitch.com
+* Then put this code into **server.js**:
 ```
 const http = require('http');
 const express = require('express');
@@ -41,7 +22,7 @@ setInterval(() => {
  http.get(`http://${process.env.PROJECT_DOMAIN}.glitch.me/`);
 }, 280000);
 ```
-* Then make a new file called **watch.json** and paste this code inside of the file.
+* Ater that is done, make a new file called **watch.json** and paste the following code inside of the file.
 ```
 {
 "install": {
@@ -65,7 +46,7 @@ setInterval(() => {
 ```
 This does so the bot will only be updated once per 10 minutes, due to that if your Discord Bot gets pinged 1000+ times per hour then it will change it's token.
 
-* Now, make a new file called **bot.js** and add everything from the **bot.js** file in this repository.
+* Now, make a new file called **bot.js** and add everything from the **[bot.js](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/blob/master/bot.js)** file in this repository.
 
 ### That should be it, now you just need to configure your **Discord bot token**, **Minecraft server IP**, **Minecraft server port** (and messages if you feel to do that).
 
