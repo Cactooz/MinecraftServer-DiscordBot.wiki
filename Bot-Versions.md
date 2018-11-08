@@ -1,6 +1,6 @@
 # Different Versions and styles of the Bot
 The Bot has evolved over time and there are 3 different mayor versions.
-The first and oldest one are only sending you a text message from a predefined ip addresw, while the sencond two are more complex and are able to do more stuff. The second one introduces embed messages and the version 3 bot adds more customization.
+The first and oldest one are only sending you a text message from a predefined ip address, while the sencond two are more complex and are able to do more stuff. The second one introduces embed messages and the version 3 bot adds more customization.
 
 ## Version 1
 It's the first version and it has a simple Text message that gives you the server status from a predefined server IP. No more functions are added. _Server IP, Port & messages can be changed in the bot.js._
@@ -26,3 +26,4 @@ This version had a minor rewrite of the code and Introduces the embed messages i
 * [Version 2.0.0 BETA 1](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.0.0-beta1) (BETA Build)
 
 ## Version 3
+This is the biggest version of them all, with a total rewrite of all code and a whole new way to add more commands.
