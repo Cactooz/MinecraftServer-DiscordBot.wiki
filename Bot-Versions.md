@@ -2,12 +2,17 @@
 The Bot has evolved over time and there are 3 different mayor versions.
 The first and oldest one are only sending you a text message from a predefined ip address, while the sencond two are more complex and are able to do more stuff. The second one introduces embed messages and the version 3 bot adds more customization.
 
+### Navigate:
+* [Version 1](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Bot-Versions#version-1)
+* [Version 2](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Bot-Versions#version-2)
+* [Version 3](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Bot-Versions#version-3)
+
 ## Version 1
 It's the first version and it has a simple Text message that gives you the server status from a predefined server IP. No more functions are added. _Server IP, Port & messages can be changed in the bot.js._
 
 ![Version 1 status message](https://i.imgur.com/AwCX26A.png)
 
-### **Download**:
+### Downloads:
 * [Version 1.1.2](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v1.1.2) (Latest/Recommended)
 * [Version 1.1.1](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v1.1.1)
 * [Version 1.1.0](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v1.1.0)
@@ -17,7 +22,7 @@ This version had a minor rewrite of the code and Introduces the embed messages i
 
 ![Version 2 status message(Online)](https://i.imgur.com/m6dNtf5.png) ![Version 2 status message(Offline)](https://i.imgur.com/mRFAfmi.png)
 
-### **Download**:
+### Downloads:
 * [Version 2.1.1](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.1.1) (Latest/Recommended)
 * [Version 2.1.0](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.1.1)
 * [Version 2.0.0](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.1.1)
