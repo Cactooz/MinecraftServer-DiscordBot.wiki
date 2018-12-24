@@ -26,9 +26,12 @@ This version had a minor rewrite of the code and Introduces the embed messages i
 * [Version 2.1.1](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.1.1) (Latest/Recommended)
 * [Version 2.1.0](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.1.1)
 * [Version 2.0.0](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.1.1)
-* [Version 2.0.0 BETA 3](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.0.0-beta3) (BETA Build)
-* [Version 2.0.0 BETA 2](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.0.0-beta2) (BETA Build)
-* [Version 2.0.0 BETA 1](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.0.0-beta1) (BETA Build)
+* [Version 2.0.0 Beta 3](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.0.0-beta3) (BETA Build)
+* [Version 2.0.0 Beta 2](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.0.0-beta2) (BETA Build)
+* [Version 2.0.0 Beta 1](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/releases/tag/v2.0.0-beta1) (BETA Build)
 
 ## Version 3
-This is the biggest version of them all, with a total rewrite of all code and a whole new way to add more commands. This uppdate are adds more commands to the server and a whole new way of making them. You can pick and choose which commands you want to use for your own bot.
+This is the biggest version of them all, with a total rewrite of all code and a whole new way to add more commands. This uppdate adds more commands to the server and a whole new way of making them. You can pick and choose which commands you want to use for your own bot.
+
+### Downloads:
+* Still under development. Can be found in the [master-snapshot](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/tree/master-snapshot) branch.
