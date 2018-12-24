@@ -1,4 +1,4 @@
-# Welcome to the Wiki for my Minecraft Server Status Discord Bot!
+# Welcome to the Wiki for the Minecraft Server Status Discord Bot!
 
 I'm glad that you want to use my Discord bot 😄 
 
