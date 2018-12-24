@@ -4,9 +4,9 @@ I'm glad that you want to use my Discord bot 😄
 
 ### Navigate:
 
-* [Different Bot Versions & Style](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Bot-Versions)
 * [Using **Heroku.com**](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Heroku)
 * [Using **Glitch.com**](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Glitch)
+* [Different Bot Versions & Style](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Bot-Versions)
 * [Tips and Tricks](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Tips-and-Tricks)
 
 
