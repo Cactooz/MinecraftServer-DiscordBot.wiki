@@ -3,9 +3,9 @@
 I'm glad that you want to use my Discord bot 😄 
 
 ### Navigate:
-* [Hosting guides from *An Idiot's Guide*](https://anidiots.guide/hosting)
 * [Different Bot Versions & Style](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Bot-Versions)
 * [Tips and Tricks](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Tips-and-Tricks)
+* [Hosting guides from *An Idiot's Guide*](https://anidiots.guide/hosting)
 * [~~Host using **Heroku.com**~~ OLD](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Heroku)
 * [~~Host using **Glitch.com**~~ OLD](https://github.com/TheCactusMonkey/MinecraftServer-DiscordBot/wiki/Glitch)
 
@@ -22,4 +22,3 @@ Also, I just want to say that this is my first big project that I'm coding and I
   * if the code doesn't work for you.
   * if your server can't be pinged.
   * if you break my copyright.
-
