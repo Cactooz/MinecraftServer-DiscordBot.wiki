@@ -1,5 +1,7 @@
 # How to host the bot using Glitch.com
 
+### **THIS IS OLD AND DEPRECATED, FOLLOW THIS [HOSTING GUIDE](https://anidiots.guide/hosting) BY *An Idiot's Guide* INSTEAD.**
+
 * First of all make an account on [Glitch](glitch.com), using GitHub.
 * Then click on **New Project** and then on **hello-express** (simple node app).
 * Go up to the right of your screen and click on the profile icon. Disable the option **Refresh App on Changes**.
@@ -53,7 +55,7 @@ setInterval(() => {
 ## If you want to be extra safe then follow these last steps.
 
 * Go into your **.env** file. That looks like this ![.env file](https://i.imgur.com/fwED4kn.png?1) and remove everything inside of it.
-* Then add this into that file indsted.
+* Then add this into that file instead.
 ```
 BOT_TOKEN=abc123 //change to your Discord bot token
 SERVER_IP=mcserver.net //change to your Minecraft server IP
@@ -74,7 +76,7 @@ This does so it's only you that can see the Bot Token, Server IP and Port.
 
 ### Make your project private
 
-* To make it even more safe, go up to the left of your screen and click at the **Project Options**.
+* To make it even safer, go up to the left of your screen and click at the **Project Options**.
 * In there you should see a lock that looks something like this ![lock](https://i.imgur.com/MtiEHlC.png). Click on that so it locks, like this ![locked](https://i.imgur.com/HamDEEC.png).
 
 Done, now only you will be able to view the project, except if you invite anyone else to help you.
